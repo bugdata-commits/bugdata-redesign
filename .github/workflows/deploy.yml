@@ -23,13 +23,10 @@ jobs:
       - run: pnpm install
       - working-directory: client
         run: pnpm build
-      # Copy built output to repo root for Pages
-      - run: |
-          mkdir -p out
-          cp -r client/dist/public/* out/
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: out
+          path: client/dist/public
+          # This path exists after pnpm build
 
   deploy:
     environment:
