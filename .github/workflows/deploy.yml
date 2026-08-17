@@ -1,4 +1,4 @@
-name: Deploy to GitHub Pages
+name: Deploy
 
 on:
   push:
@@ -9,8 +9,7 @@ permissions:
   pages: write
   id-token: write
 
-concurrency:
-  group: pages
+concurrency: pages
 
 jobs:
   build:
@@ -20,15 +19,17 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-          cache: pnpm
       - run: npm i -g pnpm
-      - working-directory: client
-        run: pnpm install --frozen-lockfile
+      - run: pnpm install
       - working-directory: client
         run: pnpm build
+      # Copy built output to repo root for Pages
+      - run: |
+          mkdir -p out
+          cp -r client/dist/public/* out/
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: client/dist/public
+          path: out
 
   deploy:
     environment:
