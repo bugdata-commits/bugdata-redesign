@@ -1,0 +1,34 @@
+{
+  "build_command": "pnpm run build",
+  "capabilities": [],
+  "dev_command": "pnpm run dev",
+  "env_vars": {},
+  "experiments": null,
+  "git_remote": {
+    "repo_url": "https://7f0548f6b28a1758d9bf7be630d36cb4.artifacts.cloudflare.net/git/prod/HHr4WhcXzApmARx2pccs4n.git",
+    "expiration": "2026-08-16T15:01:38.202Z",
+    "token": "art_v2_x_946d3f76c04cc3f5e996d9deee155f3f5a41a60a?expires=1786892498",
+    "backend": "GIT_BACKEND_ARTIFACTS"
+  },
+  "name": "bugdata-redesign",
+  "path": "/home/ubuntu/bugdata-redesign",
+  "port": 3000,
+  "secrets": {
+    "BUILT_IN_FORGE_API_KEY": "W5Hn28HrXpcoLcgNGfMn7q",
+    "BUILT_IN_FORGE_API_URL": "https://forge.manus.ai",
+    "JWT_SECRET": "QwYxnX6nhNuQKPE7gUHkyv",
+    "OAUTH_SERVER_URL": "https://api.manus.im",
+    "OWNER_NAME": "BUG DATA INVESTMENTS",
+    "OWNER_OPEN_ID": "RPg93dJdbxuF6P5F36JCdb",
+    "VITE_ANALYTICS_ENDPOINT": "https://manus-analytics.com",
+    "VITE_ANALYTICS_WEBSITE_ID": "33a55ecb-0e4d-4cbd-8721-50306c7b133b",
+    "VITE_APP_ID": "HHr4WhcXzApmARx2pccs4n",
+    "VITE_APP_LOGO": "",
+    "VITE_APP_TITLE": "BugData — AI Growth \u0026 Intelligence",
+    "VITE_FRONTEND_FORGE_API_KEY": "KSLqvdaTb6vayYSMmTAqMT",
+    "VITE_FRONTEND_FORGE_API_URL": "https://forge.manus.ai",
+    "VITE_OAUTH_PORTAL_URL": "https://manus.im"
+  },
+  "template_id": "web-static",
+  "test_command": "pnpm test"
+}

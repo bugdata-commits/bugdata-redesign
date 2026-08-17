@@ -1,0 +1,9 @@
+- [x] Add a branded floating WhatsApp trigger with a compact contact prompt.
+- [x] Configure a pre-filled BugData enquiry message and accessible open/close controls.
+- [x] Verify desktop and mobile placement, keyboard behavior, and production build.
+- [x] Map service pathways and assessment routes to specific WhatsApp enquiry messages.
+- [x] Verify that the floating widget and each service CTA preserve the selected visitor context.
+- [x] Create reusable dedicated service-page content, metadata, and conversion structure.
+- [x] Add search-friendly routes for AI search and SEO, AI automation, digital security, and business intelligence.
+- [x] Connect homepage pathways, primary navigation, and service-specific WhatsApp prompts to the new routes.
+- [x] Verify the new URLs, mobile layouts, internal links, and production build.
